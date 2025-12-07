@@ -1,0 +1,53 @@
+body{
+   background-color: rgb(11, 74, 74); 
+}
+.container{
+    border-radius: 5px;
+    /* background-color: rgb(11, 74, 74); */
+   background-color: rgb(11, 74, 74); 
+   box-shadow: 5px 5px 16px black;
+}
+.container h1{
+    color:#17a2b8 ;
+}
+.container form button:hover{
+/* border-color: #17a2b8; */
+background-color: #17a2b8;
+color: white;
+}
+.container form button{
+    background-color:rgb(11, 74, 74) ;
+      color:#17a2b8 ;
+}
+.container form button:focus{
+    border-color:#17a2b8 !important;
+    box-shadow: 1px 1px 10px #17a2b8 !important ;
+     background-color: rgb(11, 74, 74); 
+     color: white;
+}
+.container form input:focus{
+ border-color:#17a2b8 !important;
+    box-shadow: 1px 1px 10px #17a2b8 !important ;
+     background-color: rgb(11, 74, 74); 
+     color: white;
+}
+.container form input::placeholder{
+    color: grey;
+}
+.container form input{
+    background-color: rgb(11, 74, 74); 
+}
+.container p{
+    margin-top: 80px;
+    padding-top: 10px;
+    
+}
+.container p a{
+    text-decoration: none;
+    color: white;
+}
+.container p a:hover{
+    text-decoration: underline;
+}
+
+
